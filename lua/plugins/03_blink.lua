@@ -1,8 +1,38 @@
 local icons = require "helpers.icons".icons
+local pack_hooks = require "helpers.pack_hooks"
 
 local cmp = require "blink-cmp"
 
-cmp.build():pwait()
+local is_building = false
+
+local function build()
+  if is_building then return end
+  is_building = true
+  vim.notify("blink.cmp: building", vim.log.levels.INFO)
+
+  vim.system({
+    vim.v.progpath, "--headless", "-u", "NONE", "-i", "NONE",
+    "--cmd", "packadd blink.lib",
+    "--cmd", "packadd blink.cmp",
+    "-c", "lua local ok, err = require('blink.cmp').build():pwait() if not ok then io.stderr:write(tostring(err)) vim.cmd.cquit() end",
+    "-c", "qa!",
+  }, { text = true }, function(res)
+    vim.schedule(function()
+      is_building = false
+      if res.code == 0 then
+        vim.notify("blink.cmp: fuzzy matcher built, restart nvim", vim.log.levels.INFO)
+      else
+        vim.notify(("blink.cmp: build failed (exit %d)\n%s"):format(res.code, vim.trim(res.stderr or "")), vim.log.levels.ERROR)
+      end
+    end)
+  end)
+end
+
+-- NOTE: things that run build()
+pack_hooks.on("blink.cmp", build)
+vim.api.nvim_create_user_command("BlinkBuild", build, { desc = "Build blink.cmp's fuzzy matcher in the background" })
+if not cmp.library_available() then build() end
+
 
 cmp.setup {
   enabled = function()

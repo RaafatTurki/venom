@@ -42,7 +42,6 @@ vim.pack.add ({
   { src = "https://github.com/mason-org/mason-lspconfig.nvim" },
   { src = "https://github.com/neovim/nvim-lspconfig" },
   { src = "https://github.com/jghauser/fold-cycle.nvim" },
-  { src = "https://github.com/kevinhwang91/promise-async" },
   { src = "https://github.com/stevearc/conform.nvim" },
   { src = "https://github.com/nvim-neo-tree/neo-tree.nvim" },
   { src = "https://github.com/b0o/schemastore.nvim" },
@@ -51,8 +50,6 @@ vim.pack.add ({
   { src = "https://github.com/Saghen/blink.lib" },
   { src = "https://github.com/artemave/workspace-diagnostics.nvim" },
   { src = "https://github.com/rhaiscript/vim-rhai" }, -- remove once a rhai treesitter parser is available
-  { src = "https://github.com/MeanderingProgrammer/render-markdown.nvim" },
-  { src = "https://github.com/NTBBloodbath/color-converter.nvim" },
 
   { src = "https://github.com/monkoose/neocodeium" },
   { src = "https://github.com/lowitea/aw-watcher.nvim" },

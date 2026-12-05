@@ -53,18 +53,7 @@ end
 
 vim.o.quickfixtextfunc = '{info -> v:lua.require("helpers.better_qflist").qftf(info)}'
 
-vim.cmd [[
-  if exists('b:current_syntax')
-  finish
-  endif
-
-  " the lnum:col (e.g., 5:10) in the quickfix buffer
-  syntax match qfLineNum /\d\+:\d\+/
-
-  hi def link qfLineNum ErrorMsg
-
-  let b:current_syntax = 'qf'
-]]
+-- NOTE: the lnum:col highlight lives in after/syntax/qf.vim
 
 -- keybinds
 -- NOTE: the commented out keybinds are for looping around the quickfix list

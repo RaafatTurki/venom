@@ -12,17 +12,9 @@
       "rev": "8b04d0e0acc8565cfa4dd291a89a9212b7262633",
       "src": "https://github.com/saghen/blink.lib"
     },
-    "color-converter.nvim": {
-      "rev": "5888e92cbccf0de202d2b617f6a8f3011a43bd52",
-      "src": "https://github.com/NTBBloodbath/color-converter.nvim"
-    },
     "conform.nvim": {
       "rev": "619363c30309d29ffa631e67c8183f2a72caa373",
       "src": "https://github.com/stevearc/conform.nvim"
-    },
-    "diffs.nvim": {
-      "rev": "e6d3aa4bb400287ba1a612e28b5cd55e0ba15726",
-      "src": "https://github.com/barrettruth/diffs.nvim"
     },
     "fold-cycle.nvim": {
       "rev": "6144567b3307bbcfed0e5b2dd23acb9576575d9e",
@@ -72,14 +64,6 @@
       "rev": "74b06c6c75e4eeb3108ec01852001636d85a932b",
       "src": "https://github.com/nvim-lua/plenary.nvim"
     },
-    "promise-async": {
-      "rev": "119e8961014c9bfaf1487bf3c2a393d254f337e2",
-      "src": "https://github.com/kevinhwang91/promise-async"
-    },
-    "render-markdown.nvim": {
-      "rev": "f422cb5c6855f150e2ddcfaf44e7157b98b34f6a",
-      "src": "https://github.com/MeanderingProgrammer/render-markdown.nvim"
-    },
     "schemastore.nvim": {
       "rev": "a652fcc01bf03946ab94b815be8c80ee157cbe1a",
       "src": "https://github.com/b0o/schemastore.nvim"
@@ -87,10 +71,6 @@
     "snacks.nvim": {
       "rev": "882c996cf28183f4d63640de0b4c02ec886d01f2",
       "src": "https://github.com/folke/snacks.nvim"
-    },
-    "tree-sitter-manager.nvim": {
-      "rev": "9dc4ffc4fb010e7abb976a92360c2c5a7d324c15",
-      "src": "https://github.com/romus204/tree-sitter-manager.nvim"
     },
     "vim-rhai": {
       "rev": "b0585e2c92a4a64edcd060836ae41d1e698ebc20",

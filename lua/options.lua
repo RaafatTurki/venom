@@ -93,11 +93,10 @@ vim.opt.listchars:append {
   extends = "»",
   precedes = "«",
 }
-vim.opt.diffopt = {
-  "internal",
+vim.opt.diffopt:remove "linematch:40"
+vim.opt.diffopt:append {
   "algorithm:patience",
-  "indent-heuristic",
-  "linematch:60"
+  "linematch:60",
 }
 vim.opt.nrformats:append 'unsigned'
 vim.opt.whichwrap:append '<,>,[,]' -- arrow keys can wrap around to next line
